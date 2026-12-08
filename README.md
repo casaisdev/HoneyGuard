@@ -73,7 +73,7 @@ HoneyGuard is a sophisticated honeypot platform designed to attract, detect, and
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/casaislabs/HoneyGuard.git
+git clone https://github.com/casaisdev/HoneyGuard.git
 cd HoneyGuard
 ```
 
